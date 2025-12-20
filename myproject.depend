@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1766199382 source:c:\users\86997\desktop\myproject\main.cpp
+	<SFML/Graphics.hpp>
+	<vector>
+	<ctime>
+	<optional>
+	<cmath>
+	<string>
+	<iostream>
+
